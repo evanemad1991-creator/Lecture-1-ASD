@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Lecture Video</title>
+</head>
+<body>
+  <<iframe src="https://player.vdocipher.com/v2/?otp=20160313versUSE3232wMvbZA5AMiZXqp4QBI4WssA9wQK12jVJRdZc1tmY2Fofy&playbackInfo=eyJ2aWRlb0lkIjoiMDA2YWZhYzM3ZjUyNDg4NGJkMmVlNTRlNjlkMTI5MWQifQ==" style="border:0;height:360px;width:640px;max-width:100%" allowFullScreen="true" allow="encrypted-media"></iframe>>
+  </body>
+</html>
